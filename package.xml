@@ -75,6 +75,7 @@
         <members>MyProfilePageControllerTest</members>
         <members>NumberUtility</members>
         <members>NumberUtilityTest</members>
+        <members>OrderCalculator</members>
         <members>PostPriceChangeToSlack</members>
         <members>PostPriceChangeToSlackTest</members>
         <members>PropertyController</members>
@@ -3748,6 +3749,7 @@
         <members>HCare__c</members>
         <members>HDT_MM__c</members>
         <members>HD_Obj__c</members>
+        <members>HippoIns__c</members>
         <members>IBMObject__c</members>
         <members>IGObjFin__c</members>
         <members>Idea</members>
@@ -4297,6 +4299,7 @@
         <members>HD_Obj__c</members>
         <members>Heat_Map</members>
         <members>Heat_Map_Mock</members>
+        <members>HippoIns__c</members>
         <members>House_Explorer</members>
         <members>IBMObject__c</members>
         <members>IndustryPrice__c</members>
@@ -4595,6 +4598,7 @@
         <members>Price_Change_Push_Notification</members>
         <members>RCFlow</members>
         <members>Screen_Flow</members>
+        <members>Screen_Label_T1</members>
         <members>Summarize_Current_Case</members>
         <name>Flow</name>
     </types>
@@ -4608,6 +4612,7 @@
         <members>Price_Change_Push_Notification</members>
         <members>RCFlow</members>
         <members>Screen_Flow</members>
+        <members>Screen_Label_T1</members>
         <members>Summarize_Current_Case</members>
         <name>FlowDefinition</name>
     </types>
@@ -4779,6 +4784,7 @@
         <members>HCare__c-HCare Layout</members>
         <members>HDT_MM__c-HDT MM Layout</members>
         <members>HD_Obj__c-HD Obj Layout</members>
+        <members>HippoIns__c-HippoIns Layout</members>
         <members>IBMObject__c-IBMObject Layout</members>
         <members>IGObjFin__c-IGObjFin Layout</members>
         <members>Idea-Idea Layout</members>
@@ -5140,6 +5146,7 @@
         <members>HCare__c.All</members>
         <members>HDT_MM__c.All</members>
         <members>HD_Obj__c.All</members>
+        <members>HippoIns__c.All</members>
         <members>IBMObject__c.All</members>
         <members>Idea.Ideas_Last_7_Days</members>
         <members>Incident.AllIncidentsDefault</members>
