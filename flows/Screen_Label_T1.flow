@@ -31,8 +31,9 @@
     </processMetadataValues>
     <processType>Flow</processType>
     <screens>
+        <description>Description is new here</description>
         <name>HiIns_Label</name>
-        <label>HiIns Label</label>
+        <label>Change of Label</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
         <allowBack>true</allowBack>
@@ -40,7 +41,16 @@
         <allowPause>true</allowPause>
         <showFooter>true</showFooter>
         <showHeader>true</showHeader>
+        <stageReference>
+            <elementReference>SR_new</elementReference>
+        </stageReference>
     </screens>
+    <stages>
+        <name>SR_new</name>
+        <isActive>true</isActive>
+        <label>SR new</label>
+        <stageOrder>1</stageOrder>
+    </stages>
     <start>
         <locationX>0</locationX>
         <locationY>0</locationY>

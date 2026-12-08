@@ -45,6 +45,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>HippoIns__c.HIns_Field__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>MTX_Cust_Obj__c.Emp_Start_Date__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -68,6 +73,13 @@
         <field>YTurquoise__c.PickList_Value__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <flowAccesses>
+        <enabled>false</enabled>
+        <flow>Screen_Label_T1</flow>
+    </flowAccesses>
+    <layoutAssignments>
+        <layout>HippoIns__c-HippoIns Layout</layout>
+    </layoutAssignments>
     <layoutAssignments>
         <layout>MTX_Cust_Obj__c-MTX_Cust_Obj Layout</layout>
     </layoutAssignments>

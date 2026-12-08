@@ -1837,6 +1837,7 @@
         <members>HCare__c.HCare_F__c</members>
         <members>HDT_MM__c.HTB_FF__c</members>
         <members>HD_Obj__c.HDField__c</members>
+        <members>HippoIns__c.HIns_Field__c</members>
         <members>IBMObject__c.IBMField__c</members>
         <members>IGObjFin__c.IGField__c</members>
         <members>Idea.Categories</members>

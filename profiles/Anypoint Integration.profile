@@ -16,11 +16,23 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>HippoIns__c.HIns_Field__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>TObjJ11__c.TEmail__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <flowAccesses>
+        <enabled>false</enabled>
+        <flow>Screen_Label_T1</flow>
+    </flowAccesses>
     <layoutAssignments>
         <layout>ClObj__c-ClObj Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>HippoIns__c-HippoIns Layout</layout>
     </layoutAssignments>
     <layoutAssignments>
         <layout>N24EPobj__c-N24EPobj Layout</layout>

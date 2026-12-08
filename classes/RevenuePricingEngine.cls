@@ -1,4 +1,6 @@
 public class RevenuePricingEngine {
+    
+    //Class Declaration
     public class QuoteLine {
         public String productName;
         public Decimal unitPrice;
@@ -20,6 +22,7 @@ public class RevenuePricingEngine {
             this.subscriptionMonths = subscriptionMonths;
         }
     }
+
     public class QuoteResult {
         public Decimal subtotal;
         public Decimal discountAmount;
@@ -88,7 +91,5 @@ public class RevenuePricingEngine {
                 'Subscription months must be greater than zero.'
             );
         }
-    
-        //EOLine
     }
 }
