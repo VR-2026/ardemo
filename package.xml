@@ -76,6 +76,7 @@
         <members>NumberUtility</members>
         <members>NumberUtilityTest</members>
         <members>OrderCalculator</members>
+        <members>OrderCalculatorTest</members>
         <members>PostPriceChangeToSlack</members>
         <members>PostPriceChangeToSlackTest</members>
         <members>PropertyController</members>
@@ -3822,6 +3823,7 @@
         <members>NObjs__c</members>
         <members>NTObject__c</members>
         <members>NTObjects__c</members>
+        <members>NT_EFA__c</members>
         <members>NTestO__c</members>
         <members>NTestObject__c</members>
         <members>NamespaceRegistry</members>
@@ -4330,6 +4332,7 @@
         <members>NObjs__c</members>
         <members>NTObject__c</members>
         <members>NTObjects__c</members>
+        <members>NT_EFA__c</members>
         <members>NTestObject__c</members>
         <members>NewCustObject__c</members>
         <members>NewObjMar28__c</members>
@@ -4841,6 +4844,7 @@
         <members>NObjs__c-NObjs Layout</members>
         <members>NTObject__c-NTObject Layout</members>
         <members>NTObjects__c-NTObjects Layout</members>
+        <members>NT_EFA__c-NT-EFA Layout</members>
         <members>NTestO__c-NTestO Layout</members>
         <members>NTestObject__c-NTestObject Layout</members>
         <members>NewCustObject__c-NewCustObject Layout</members>
@@ -5187,6 +5191,7 @@
         <members>NObjs__c.All</members>
         <members>NTObject__c.All</members>
         <members>NTObjects__c.All</members>
+        <members>NT_EFA__c.All</members>
         <members>NTestObject__c.All</members>
         <members>NamespaceRegistry.All_Namespace_Registries</members>
         <members>NewCustObject__c.All</members>

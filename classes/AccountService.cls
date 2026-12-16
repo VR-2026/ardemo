@@ -1,8 +1,6 @@
 public with sharing class AccountService {
-//New Comment Added now
-
     public static String getAccountType(Integer employeeCount) {
-
+//Check EmpC
         if (employeeCount == null) {
             throw new IllegalArgumentException('Employee count cannot be null');
         }
@@ -17,6 +15,7 @@ public with sharing class AccountService {
             return 'Enterprise';
         }
     }
+    
     public static Decimal calculateDiscount(Decimal amount) {
         if (amount == null || amount <= 0) {
             return 0;
@@ -42,4 +41,5 @@ public with sharing class AccountService {
         ];
     
     }
+    //EoL
 }

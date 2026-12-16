@@ -33,7 +33,7 @@
     <screens>
         <description>Description is new here</description>
         <name>HiIns_Label</name>
-        <label>Change of Label</label>
+        <label>Changed Label</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
         <allowBack>true</allowBack>
@@ -44,6 +44,27 @@
         <stageReference>
             <elementReference>SR_new</elementReference>
         </stageReference>
+        <styleSettings>
+            <propertyName>--flowruntime-c-flow-background-color</propertyName>
+            <propertyValue>
+                <stringValue>#904141</stringValue>
+            </propertyValue>
+            <scope>Container</scope>
+        </styleSettings>
+        <styleSettings>
+            <propertyName>--flowruntime-c-flow-border-weight</propertyName>
+            <propertyValue>
+                <stringValue>1rem</stringValue>
+            </propertyValue>
+            <scope>Container</scope>
+        </styleSettings>
+        <styleSettings>
+            <propertyName>--flowruntime-c-flow-radius-border</propertyName>
+            <propertyValue>
+                <stringValue>2rem</stringValue>
+            </propertyValue>
+            <scope>Container</scope>
+        </styleSettings>
     </screens>
     <stages>
         <name>SR_new</name>
