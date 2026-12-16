@@ -106,6 +106,10 @@
         <visible>true</visible>
     </applicationVisibilities>
     <classAccesses>
+        <apexClass>AccountService</apexClass>
+        <enabled>false</enabled>
+    </classAccesses>
+    <classAccesses>
         <apexClass>BotController</apexClass>
         <enabled>true</enabled>
     </classAccesses>
@@ -244,6 +248,10 @@
     <classAccesses>
         <apexClass>LIFXControllerTest</apexClass>
         <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>OrderCalculatorTest</apexClass>
+        <enabled>false</enabled>
     </classAccesses>
     <classAccesses>
         <apexClass>PostPriceChangeToSlack</apexClass>
@@ -2498,6 +2506,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>NT_EFA__c.EFAPhone__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>NTestObj__c.TField__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -4021,6 +4034,10 @@
         <field>teobjs19__c.Test_Field__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <flowAccesses>
+        <enabled>false</enabled>
+        <flow>Screen_Label_T1</flow>
+    </flowAccesses>
     <layoutAssignments>
         <layout>ACC__c-ACC Layout</layout>
     </layoutAssignments>
@@ -4251,6 +4268,9 @@
     </layoutAssignments>
     <layoutAssignments>
         <layout>My_Profile__c-My Profile Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>NT_EFA__c-NT-EFA Layout</layout>
     </layoutAssignments>
     <layoutAssignments>
         <layout>NTestObj__c-NTestObj Layout</layout>
@@ -4536,6 +4556,10 @@
     </tabVisibilities>
     <tabVisibilities>
         <tab>Mock_Demo__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
+        <tab>NT_EFA__c</tab>
         <visibility>DefaultOn</visibility>
     </tabVisibilities>
     <tabVisibilities>

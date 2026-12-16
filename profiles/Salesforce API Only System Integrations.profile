@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Profile xmlns="http://soap.sforce.com/2006/04/metadata">
     <classAccesses>
+        <apexClass>AccountService</apexClass>
+        <enabled>false</enabled>
+    </classAccesses>
+    <classAccesses>
         <apexClass>BotController</apexClass>
         <enabled>false</enabled>
     </classAccesses>
@@ -20,10 +24,19 @@
         <apexClass>BotRecord</apexClass>
         <enabled>true</enabled>
     </classAccesses>
+    <classAccesses>
+        <apexClass>OrderCalculatorTest</apexClass>
+        <enabled>false</enabled>
+    </classAccesses>
     <custom>true</custom>
     <fieldPermissions>
         <editable>true</editable>
         <field>Account.UniSUper__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>NT_EFA__c.EFAPhone__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
@@ -36,12 +49,23 @@
         <field>ObjDemoTest__c.STIme__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <flowAccesses>
+        <enabled>false</enabled>
+        <flow>Screen_Label_T1</flow>
+    </flowAccesses>
+    <layoutAssignments>
+        <layout>NT_EFA__c-NT-EFA Layout</layout>
+    </layoutAssignments>
     <layoutAssignments>
         <layout>NTestObj__c-NTestObj Layout</layout>
     </layoutAssignments>
     <layoutAssignments>
         <layout>ObjDemoTest__c-ObjDemoTest Layout</layout>
     </layoutAssignments>
+    <tabVisibilities>
+        <tab>NT_EFA__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
     <tabVisibilities>
         <tab>ObjDemoTest__c</tab>
         <visibility>DefaultOn</visibility>

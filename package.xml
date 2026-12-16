@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <version>66.0</version>
     <types>
+        <members>ARM_Chatbot</members>
+        <name>AiAuthoringBundle</name>
+    </types>
+    <types>
         <members>TestServiceAgent</members>
         <name>AiEvaluationDefinition</name>
     </types>
     <types>
+        <members>AccountService</members>
         <members>BotController</members>
         <members>BotField</members>
         <members>BotHandler</members>
@@ -41,6 +46,7 @@
         <members>JWTBearerFlow</members>
         <members>LIFXController</members>
         <members>LIFXControllerTest</members>
+        <members>OrderCalculatorTest</members>
         <members>PostPriceChangeToSlack</members>
         <members>PostPriceChangeToSlackTest</members>
         <members>PropertyController</members>
@@ -75,7 +81,7 @@
     </types>
     <types>
         <members>default_appointment_scheduling_policy</members>
-        <name>AppointmentAssignmentPolicy</name>
+        <name>AppointmentSchedulingPolicy</name>
     </types>
     <types>
         <members>Lead.Qualify_Lead</members>
@@ -133,11 +139,13 @@
         <name>AutoResponseRules</name>
     </types>
     <types>
+        <members>ARM_Chatbot</members>
         <members>Copilot_for_Salesforce</members>
         <members>Support_Agent</members>
         <name>Bot</name>
     </types>
     <types>
+        <members>ARM_Chatbot.v1</members>
         <members>Copilot_for_Salesforce.v1</members>
         <members>Support_Agent.v1</members>
         <name>BotVersion</name>
@@ -1409,6 +1417,7 @@
         <members>MessagingSession.Status</members>
         <members>Mock_Demo__c.mDemoField__c</members>
         <members>My_Profile__c.First_Name__c</members>
+        <members>NT_EFA__c.EFAPhone__c</members>
         <members>NTestObj__c.TField__c</members>
         <members>ObjDemoTest__c.STIme__c</members>
         <members>ObjMass__c.RMField__c</members>
@@ -2379,6 +2388,7 @@
         <members>Mock_Demo__c</members>
         <members>My_Profile__c</members>
         <members>NObjectsTas__c</members>
+        <members>NT_EFA__c</members>
         <members>NTestObj__c</members>
         <members>ObjDemoTest__c</members>
         <members>ObjMass__c</members>
@@ -2544,6 +2554,7 @@
         <members>MetaObject__c</members>
         <members>Mock_Demo__c</members>
         <members>NObjectsTas__c</members>
+        <members>NT_EFA__c</members>
         <members>ObjDemoTest__c</members>
         <members>ObjMass__c</members>
         <members>Property_Explorer1</members>
@@ -2894,6 +2905,7 @@
         <name>EscalationRule</name>
     </types>
     <types>
+        <members>Account_Record_Page</members>
         <members>Command_Center</members>
         <members>Einstein_Vision</members>
         <members>House_Explorer1</members>
@@ -2910,6 +2922,7 @@
         <members>Post_Price_Changes_to_Slack</members>
         <members>Price_Change_Push_Notification</members>
         <members>RCFlow</members>
+        <members>Screen_Label_T1</members>
         <name>Flow</name>
     </types>
     <types>
@@ -2918,7 +2931,12 @@
         <members>Post_Price_Changes_to_Slack</members>
         <members>Price_Change_Push_Notification</members>
         <members>RCFlow</members>
+        <members>Screen_Label_T1</members>
         <name>FlowDefinition</name>
+    </types>
+    <types>
+        <members>ARM_Chatbot_v1</members>
+        <name>GenAiPlannerBundle</name>
     </types>
     <types>
         <members>DE Default</members>
@@ -3028,6 +3046,7 @@
         <members>Mock_Demo__c-Mock Demo Layout</members>
         <members>My_Profile__c-My Profile Layout</members>
         <members>NObjectsTas__c-NObjectsTas Layout</members>
+        <members>NT_EFA__c-NT-EFA Layout</members>
         <members>NTestObj__c-NTestObj Layout</members>
         <members>ObjDemoTest__c-ObjDemoTest Layout</members>
         <members>ObjMass__c-RMDemo Layout</members>
@@ -3194,6 +3213,7 @@
         <members>MetaObject__c.All</members>
         <members>Mock_Demo__c.All</members>
         <members>NObjectsTas__c.All</members>
+        <members>NT_EFA__c.All</members>
         <members>ObjDemoTest__c.All</members>
         <members>ObjMass__c.All</members>
         <members>OperatingHours.All_OperatingHours</members>
@@ -3287,12 +3307,18 @@
     <types>
         <members>Experience_Profile_Manager</members>
         <members>New_Per_set</members>
+        <members>NextGen_1bYdM000000C1TNUA0_Permissions</members>
         <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>force__AgentforceServiceAgentUserPsg</members>
+        <name>PermissionSetGroup</name>
     </types>
     <types>
         <members>Admin</members>
         <members>Analytics Cloud Integration User</members>
         <members>Analytics Cloud Security User</members>
+        <members>Anypoint Integration</members>
         <members>Authenticated Website</members>
         <members>Chatter External User</members>
         <members>Chatter Free User</members>
@@ -3309,7 +3335,9 @@
         <members>Customer Community User</members>
         <members>Customer Portal Manager Custom</members>
         <members>Customer Portal Manager Standard</members>
+        <members>Einstein Agent User</members>
         <members>External Apps Login User</members>
+        <members>External Einstein Agent User</members>
         <members>External Identity User</members>
         <members>Force%2Ecom - App Subscription User</members>
         <members>Force%2Ecom - Free User</members>
