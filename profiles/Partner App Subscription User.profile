@@ -358,6 +358,10 @@
         <enabled>false</enabled>
     </classAccesses>
     <classAccesses>
+        <apexClass>OrderCalculatorTest</apexClass>
+        <enabled>false</enabled>
+    </classAccesses>
+    <classAccesses>
         <apexClass>PostPriceChangeToSlack</apexClass>
         <enabled>true</enabled>
     </classAccesses>
@@ -2729,6 +2733,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>NT_EFA__c.EFAPhone__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>NewCustObject__c.SField__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -4775,6 +4784,9 @@
     </layoutAssignments>
     <layoutAssignments>
         <layout>NTObjects__c-NTObjects Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>NT_EFA__c-NT-EFA Layout</layout>
     </layoutAssignments>
     <layoutAssignments>
         <layout>NewCustObject__c-NewCustObject Layout</layout>

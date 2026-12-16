@@ -5,6 +5,10 @@
         <enabled>false</enabled>
     </classAccesses>
     <classAccesses>
+        <apexClass>OrderCalculatorTest</apexClass>
+        <enabled>false</enabled>
+    </classAccesses>
+    <classAccesses>
         <apexClass>RevenuePricingEngine</apexClass>
         <enabled>false</enabled>
     </classAccesses>
@@ -17,6 +21,11 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>HippoIns__c.HIns_Field__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>NT_EFA__c.EFAPhone__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
@@ -36,6 +45,9 @@
     </layoutAssignments>
     <layoutAssignments>
         <layout>N24EPobj__c-N24EPobj Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>NT_EFA__c-NT-EFA Layout</layout>
     </layoutAssignments>
     <layoutAssignments>
         <layout>TObjJ11__c-TObjJ11 Layout</layout>

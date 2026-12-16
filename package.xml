@@ -2217,6 +2217,7 @@
         <members>NObject_Demo__c.DType__c</members>
         <members>NTObject__c.NCField__c</members>
         <members>NTObjects__c.Field__c</members>
+        <members>NT_EFA__c.EFAPhone__c</members>
         <members>NTestO__c.TestField__c</members>
         <members>NTestObject__c.TestField__c</members>
         <members>NamespaceRegistry.NamespacePrefix</members>

@@ -84,10 +84,23 @@
             <componentInstance>
                 <componentInstanceProperties>
                     <name>showLegacyActivityComposer</name>
-                    <value>false</value>
+                    <value>true</value>
                 </componentInstanceProperties>
                 <componentName>runtime_sales_activities:activityPanel</componentName>
                 <identifier>runtime_sales_activities_activityPanel2</identifier>
+                <visibilityRule>
+                    <criteria>
+                        <leftValue>{!Record.Active__c}</leftValue>
+                        <operator>EQUAL</operator>
+                        <rightValue>Yes</rightValue>
+                    </criteria>
+                </visibilityRule>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentName>runtime_ui_ind_mfg_advn_order_components:accountSummaryCard</componentName>
+                <identifier>runtime_ui_ind_mfg_advn_order_components_accountSummaryCard</identifier>
             </componentInstance>
         </itemInstances>
         <name>Facet-c08157f4-9099-4bf1-8b87-5687feac9678</name>
@@ -134,7 +147,7 @@
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>title</name>
-                    <value>Standard.Tab.customerDetails</value>
+                    <value>Standard.Tab.customer</value>
                 </componentInstanceProperties>
                 <componentName>flexipage:tab</componentName>
                 <identifier>flexipage_tab</identifier>
